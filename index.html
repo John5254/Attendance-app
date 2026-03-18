@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attendance List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+  <header>
+    <h1><b>J-Beloved and Co</b></h1>
+    <p>Digital attendance for everyone</p>
+  </header>
+</div>
+
+<h2>ATTENDANCE LIST</h2>
+
+<div>
+  <input type="text" id="name" placeholder="Enter name"><br>
+  <input type="text" id="phone" placeholder="Enter phone number or Nil"><br>
+  <input type="text" id="idNumber" placeholder="Enter ID number or Nil"><br>
+
+  <button onclick="addPerson()">Add</button>
+
+  <h3>ATTENDEES:</h3>
+  <ul id="list"></ul>
+
+  <button onclick="resetAll()" class="reset">Reset All</button>
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
